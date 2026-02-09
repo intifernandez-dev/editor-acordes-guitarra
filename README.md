@@ -22,7 +22,7 @@ Editor interactivo de diagramas de acordes para guitarra con funcionalidad de de
 
 ## 📸 Capturas de Pantalla
 
-### Diagrama fondo blanc
+### Diagrama fondo blanco
 ![Diagrama fondo blanco](screenshots/img_diagramawhite.png)
 
 ### Diagrama fondo negro
