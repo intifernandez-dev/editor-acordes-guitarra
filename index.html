@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de Diagramas de Acordes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Editor de Diagramas de Acordes</h1>
+        <div class="editor">
+            <div class="controls">
+                <label for="numStrings">Número de cuerdas:</label>
+                <input type="number" id="numStrings" min="1" max="10" value="6">
+                
+                <label for="numFrets">Número de trastes:</label>
+                <input type="number" id="numFrets" min="1" max="10" value="5">
+                
+                <label for="startFret">Traste inicial:</label>
+                <input type="number" id="startFret" min="1" max="24" value="1">
+                
+                <label for="title">Título del acorde:</label>
+                <input type="text" id="title" placeholder="">
+
+                <label class="switch">
+                    <input type="checkbox" id="toggleDarkMode">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="diagram-container">
+                <div class="diagram-title" id="diagramTitle"></div>
+                <div class="diagram" id="diagram">
+                    <canvas id="canvas"></canvas>
+                    <button id="resetButton" class="tooltip" aria-label="Reiniciar diagrama">🗑️
+                        <span class="tooltiptext">Reiniciar diagrama</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="options">
+                <button id="downloadJPG">Descargar JPG</button>
+                <button id="downloadPNG">Descargar PNG</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
