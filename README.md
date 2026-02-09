@@ -192,9 +192,10 @@ Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para má
 
 ## 👨‍💻 Autor
 
-**Tu Nombre**
+**Inti Fernandez**
+
 - GitHub: (https://github.com/intifernandez-dev)
-- Email:  intifernandez.dev@gmail.com
+- Email: intifernandez.dev@gmail.com
 
 ## 🙏 Agradecimientos
 
