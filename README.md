@@ -186,9 +186,6 @@ Las contribuciones son bienvenidas! Si tienes ideas para mejorar el proyecto:
 - [ ] Agregar notación de digitación (números de dedos)
 - [ ] Modo de impresión optimizado
 
-## 📝 Licencia
-
-Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para más detalles.
 
 ## 👨‍💻 Autor
 
@@ -201,11 +198,6 @@ Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para má
 
 - A mis alumnos de guitarra, por inspirar la creación de esta herramienta
 - A la comunidad de desarrolladores por los recursos educativos
-
-## 📮 Contacto
-
-¿Tienes preguntas o sugerencias? No dudes en abrir un [Issue](https://github.com/tu-usuario/editor-diagramas-acordes/issues) o contactarme directamente.
-
 ---
 
 ⭐ Si este proyecto te resultó útil, considera darle una estrella en GitHub!
